@@ -5,104 +5,122 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-11kzpk--1906-211a2b?style=for-the-badge&logo=github&logoColor=d9c7fa)](https://github.com/11kzpk-1906)
-[![Building DevAid](https://img.shields.io/badge/Building-DevAid-7660a6?style=for-the-badge&logo=python&logoColor=white)](https://github.com/11kzpk-1906/DevAid)
+[![Building OMNORA](https://img.shields.io/badge/Building-OMNORA-7660a6?style=for-the-badge&logo=python&logoColor=white)](https://github.com/11kzpk-1906/omnora)
 [![Open Source](https://img.shields.io/badge/Into-Open%20Source-51436f?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/11kzpk-1906?tab=repositories)
 
-### Hey, I'm Arnav — a student who loves building with code.
+### Hey, I'm Arnav — a student developer building useful software.
 
-I’m exploring software engineering and AI by turning curious ideas into useful projects.
+I'm exploring software engineering, AI, and systems development through hands-on projects and open-source work.
 
 </div>
 
 ---
 
-## A little about me
+## About
 
-I enjoy understanding how things work, solving practical problems, and improving a project one thoughtful step at a time. Most of my learning happens by building, testing, asking questions, and trying again.
+I enjoy understanding how software works, solving practical problems, and improving projects through experimentation, testing, and iteration.
 
-- **Working on:** [DevAid](https://github.com/11kzpk-1906/DevAid), a free, local-first toolkit for developers.
-- **Interested in:** software engineering, AI, backend systems, and developer tools.
-- **Learning through:** hands-on projects, experimentation, and open-source development.
-- **My mindset:** stay curious, keep things useful, and never stop improving.
+- **Building:** [OMNORA](https://github.com/11kzpk-1906/omnora), a local-first engineering intelligence toolkit.
+- **Maintaining:** [DevAid](https://github.com/11kzpk-1906/DevAid), a developer toolkit focused on diagnostics and safer workflows.
+- **Exploring:** Python, AI, backend systems, desktop applications, and developer experience.
+- **Approach:** privacy-minded, practical, open-source, and continuously improving.
 
-## Projects I'm proud to work on
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [DevAid](https://github.com/11kzpk-1906/DevAid)
+### [OMNORA](https://github.com/11kzpk-1906/omnora)
 
-A free, open-source toolkit that helps developers understand, inspect, and improve their projects — with a local-first approach.
+An open-source, local-first engineering toolkit for explainable project health, diagnostics, and developer intelligence.
 
-**Python · Typer · Rich · CLI**
+**Python · SQLite · React · TypeScript · Tauri · Rust**
 
 </td>
 <td width="50%" valign="top">
 
-### [ForgeAI](https://github.com/11kzpk-1906/forge-ai)
+### [DevAid](https://github.com/11kzpk-1906/DevAid)
 
-An AI assistant project exploring structured problem-solving and more helpful developer workflows.
+A free developer toolkit for project diagnostics, security hygiene, dependency inspection, backups, snapshots, and reports.
 
-**React · TypeScript · FastAPI · AI**
+**Python · Typer · Rich · CLI**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Personal Portfolio](https://github.com/11kzpk-1906/Personal-Portfolio)
+### [DevAid Module](https://github.com/11kzpk-1906/devaid-module)
 
-A place to share my projects, experiments, and progress as I grow as a developer.
+A separately installable Python package that exposes local project inspection and developer diagnostics.
 
-**Web · UI · Responsive design**
+**Python · PyPI · pytest · Ruff**
 
 </td>
 <td width="50%" valign="top">
 
+### [Personal Portfolio](https://github.com/11kzpk-1906/Personal-Portfolio)
+
+My developer portfolio, featuring project discovery, responsive UI, keyboard-friendly navigation, and public GitHub statistics.
+
+**HTML · CSS · JavaScript · GitHub Pages**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [Rajmudra Enterprises](https://github.com/11kzpk-1906/Rajmudra-Enterprises)
 
-A business website project for IT infrastructure, networking, and electronic security solutions.
+A business website for IT infrastructure, networking, surveillance, access control, and safety solutions.
 
-**Web development · UX · Deployment**
+**Next.js · React · TypeScript · GSAP**
+
+</td>
+<td width="50%" valign="top">
+
+### [Browse my repositories](https://github.com/11kzpk-1906?tab=repositories)
+
+Explore experiments, utilities, and ongoing open-source work as they evolve.
+
+**Build · Learn · Iterate**
 
 </td>
 </tr>
 </table>
 
-<sub>Also exploring: [Calculator](https://github.com/11kzpk-1906/calculator) · [Browse all repositories →](https://github.com/11kzpk-1906?tab=repositories)</sub>
-
-## Tools I work with
+## Technology
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark" alt="Python, JavaScript, TypeScript, HTML and CSS" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,rust&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS and Rust" />
 
 **Frameworks and tools**
 
-<img src="https://skillicons.dev/icons?i=react,fastapi,git,github,vscode,linux&theme=dark" alt="React, FastAPI, Git, GitHub, VS Code and Linux" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,sqlite,git,github,vscode&theme=dark" alt="React, Next.js, FastAPI, SQLite, Git, GitHub and VS Code" />
 
 </div>
 
-## What I'm exploring
+## Current learning areas
 
-| Area | Learning focus |
+| Area | Focus |
 |:--|:--|
-| Software engineering | Clean code, architecture, data structures, and testing |
-| Artificial intelligence | Practical AI applications and automation |
-| Backend development | APIs, Python, databases, and system design |
-| Developer experience | CLI tools, diagnostics, security, and CI |
-| Frontend development | Responsive interfaces and accessibility |
+| Software engineering | Architecture, data structures, testing, and maintainable code |
+| AI and developer intelligence | Practical local AI, explainable analysis, and automation |
+| Backend systems | Python, APIs, databases, and system design |
+| Desktop development | TypeScript, React, Tauri, and native integration |
+| Open source | Documentation, CI, releases, and collaborative development |
 
-## How I like to build
+## How I build
 
 <div align="center">
 
 <img src="./assets/developer-ecosystem.svg" width="100%" alt="A visual overview of the ideas and areas that inspire my software projects." />
 
-**Curiosity → Ideas → Building → Feedback → Better software**
+**Curiosity → Research → Building → Testing → Feedback → Better software**
 
 </div>
 
@@ -112,9 +130,7 @@ A business website project for IT infrastructure, networking, and electronic sec
 
 ### Thanks for visiting!
 
-I'm still learning, experimenting, and building — so there's always something new around here.
-
-**Have a look around, and feel free to say hello.**
+I'm learning by building, sharing what I learn, and making each project a little better.
 
 [Explore my repositories](https://github.com/11kzpk-1906?tab=repositories) · [Connect on GitHub](https://github.com/11kzpk-1906)
 
